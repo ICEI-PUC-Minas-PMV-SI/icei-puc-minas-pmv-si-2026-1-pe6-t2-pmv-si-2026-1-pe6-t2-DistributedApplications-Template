@@ -1,57 +1,65 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** Aguardando primeira execução automática
+**Última atualização:** 12/04/2026 01:09
 
 ---
 
 ## 📈 Resumo Geral de Contribuições
 
-Este relatório é gerado automaticamente toda segunda-feira e rastreia as contribuições individuais de cada membro da equipe.
+| Aluno                         |   Commits |   Linhas+ |   Linhas- |   Arquivos |   Docs Commits |   Docs Arquivos |
+|-------------------------------|-----------|-----------|-----------|------------|----------------|-----------------|
+| Grégory Stevão                |         7 |        11 |         9 |          5 |              5 |               2 |
+| João Borges                   |         3 |        15 |        16 |          2 |              3 |               2 |
+| João Pedro Reis Martins       |         7 |      1325 |        26 |         30 |              7 |               4 |
+| Nícolas                       |        17 |        63 |        77 |          3 |             11 |               3 |
+| Nícolas Cleiton Basilio Viana |        28 |     29634 |       870 |        158 |             13 |               3 |
+| Vitor Sales                   |        14 |      1474 |        29 |         33 |             14 |               8 |
+| github-actions[bot]           |        22 |       174 |       166 |          3 |             22 |               1 |
+| github-classroom[bot]         |         1 |      2152 |         0 |         45 |              1 |              13 |
+| gregorystevao19               |        18 |     18845 |       683 |        174 |             10 |               3 |
+| monezero                      |         2 |      4559 |       917 |         19 |              0 |               0 |
 
-| Aluno | Commits | Linhas+ | Linhas- | Arquivos | Docs Commits | Docs Arquivos |
-| --- | --- | --- | --- | --- | --- | --- |
-| _Aguardando dados..._ | - | - | - | - | - | - |
 
-## 📅 Contribuições Semanais 
+## 📅 Contribuições Semanais (Todo o Semestre)
 
-_Os dados semanais serão atualizados automaticamente após a primeira execução. O sistema rastreia as últimas 24 semanas (aproximadamente 6 meses = 1 semestre)._
+**2026-04-05**: João Borges: 1, Nícolas: 8, Nícolas Cleiton Basilio Viana: 25, Vitor Sales: 2, github-actions[bot]: 16, gregorystevao19: 5, monezero: 2
+
+**2026-03-29**: Grégory Stevão: 2, João Pedro Reis Martins: 1, github-actions[bot]: 3
+
+**2026-03-22**: Nícolas: 1, Nícolas Cleiton Basilio Viana: 2, Vitor Sales: 2, github-actions[bot]: 3, gregorystevao19: 5
+
+**2026-03-15**: Grégory Stevão: 2, Nícolas Cleiton Basilio Viana: 1, gregorystevao19: 2
+
+**2026-03-08**: Grégory Stevão: 2, João Borges: 1, João Pedro Reis Martins: 1, Nícolas: 3, Vitor Sales: 3
+
+**2026-03-01**: Grégory Stevão: 1, João Borges: 1, João Pedro Reis Martins: 5, Nícolas: 5, Vitor Sales: 1, gregorystevao19: 5
+
+**2026-02-22**: Vitor Sales: 6, gregorystevao19: 1
+
+**2026-02-15**: github-classroom[bot]: 1
+
+
 
 ## 📊 Visualização Gráfica
 
-_Os gráficos serão gerados automaticamente após commits serem feitos no projeto._
+![Contribuições Semanais](img/contribution-weekly.png)
+
+
 
 ## ℹ️ Observações
 
 - **Commits**: Número total de commits realizados
+
 - **Linhas+**: Linhas de código adicionadas
+
 - **Linhas-**: Linhas de código removidas
+
 - **Arquivos**: Número de arquivos únicos modificados
+
 - **Docs Commits**: Commits em arquivos de documentação
+
 - **Docs Arquivos**: Arquivos de documentação modificados
 
-### Como funciona?
-
-O relatório de contribuições é atualizado automaticamente através de GitHub Actions:
-
-1. **Execução Automática**: Toda segunda-feira às 00:00 UTC
-2. **Execução Manual**: Pode ser executada manualmente na aba "Actions" do GitHub
-3. **Execução por Push**: Também executa quando há commits em `src/` ou `docs/`
-
-### Métricas Rastreadas
-
-- ✅ Commits por autor e por semana
-- ✅ Linhas de código adicionadas/removidas
-- ✅ Arquivos modificados
-- ✅ Contribuições específicas em documentação
-- ✅ Visualizações gráficas (linha e pizza)
-
-### Para Professores
-
-Este relatório facilita a avaliação individual dos alunos, mostrando:
-- Distribuição do trabalho entre os membros
-- Consistência de contribuições ao longo do tempo
-- Participação em documentação vs. código
-- Padrões de atividade semanal
 
 ---
 
