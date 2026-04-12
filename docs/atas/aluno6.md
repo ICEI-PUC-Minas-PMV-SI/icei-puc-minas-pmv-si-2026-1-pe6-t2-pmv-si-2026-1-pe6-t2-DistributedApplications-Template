@@ -1,18 +1,18 @@
-# ATA de Acompanhamento - Nome completo do aluno 6
+# ATA de Acompanhamento - Nicolas Pontes Borges
 
 ## Registro de Atividades Semanais
 
 | Período | Microfundamento | Estudou? | Atividade Prevista | Atividade Realizada |
 |:-------:|:---------------:|:--------:|:------------------:|:-------------------:|
-| 09/02 - 15/02 | Gestão de Serviços de TI - Unidade 1 | ⬜ |  |  |
-| 16/02 - 22/02 | Gestão de Serviços de TI - Unidade 2 | ⬜ |  |  |
-| 23/02 - 01/03 | Arquitetura de Software Distribuído - Unidade 1 e 2 | ⬜ |  |  |
-| 02/03 - 08/03 | Arquitetura de Software Distribuído - Unidade 3 | ⬜ |  |  |
-| 09/03 - 15/03 | APIs e Web Services - Unidade 1 | ⬜ |  |  |
-| 16/03 - 22/03 | APIs e Web Services - Unidade 2 | ⬜ |  |  |
-| 23/03 - 29/03 | APIs e Web Services - Unidade 2 | ⬜ |  |  |
-| 30/03 - 05/04 | Recuperação de Informação na Web e Redes Sociais - Unidade 1 | ⬜ |  |  |
-| 06/04 - 12/04 | Recuperação de Informação na Web e Redes Sociais - Unidade 2 | ⬜ |  |  |
+| 09/02 - 15/02 | Gestão de Serviços de TI - Unidade 1 | ✅ | Reuniões iniciais para para preparação dos projetos  | Definição do tema |
+| 16/02 - 22/02 | Gestão de Serviços de TI - Unidade 2 | ✅ | Organização do grupo e planejamento | Organização do grupo e planejamento |
+| 23/02 - 01/03 | Arquitetura de Software Distribuído - Unidade 1 e 2 | ✅ | Desenvolvimento da arquitetura do sistema  | Desenvolvimento da arquitetura do sistema |
+| 02/03 - 08/03 | Arquitetura de Software Distribuído - Unidade 3 | ✅ | Implementação da arquitetura, catalogo de serviços e requisitos do projeto | Implementação do docker, nginx e rabbitMq para inicio do projeto, catalogo de serviços e requisitos do sistema  |
+| 09/03 - 15/03 | APIs e Web Services - Unidade 1 | ✅ | Infraestrutura da STOCK API | Infraestrutura da STOCK API |
+| 16/03 - 22/03 | APIs e Web Services - Unidade 2 | ✅ | Implementação endpoits da API, healthcheck | Implementação endpoits da API, healthcheck |
+| 23/03 - 29/03 | APIs e Web Services - Unidade 2 | ✅ | Desenvolvimento STOCK API | Desenvolvimento STOCK API |
+| 30/03 - 05/04 | Recuperação de Informação na Web e Redes Sociais - Unidade 1 | ✅ | Desenvolvimento STOCK API | Desenvolvimento STOCK API |
+| 06/04 - 12/04 | Recuperação de Informação na Web e Redes Sociais - Unidade 2 | ✅ | Integração das apis na pipeline do docker, gateway e revisão da docs | Integração das apis na pipeline do docker, gateway e revisão da docs |
 | 13/04 - 19/04 | Computação Ubíqua e Pervasiva e IoT - Unidade 1 | ⬜ |  |  |
 | 20/04 - 26/04 | Computação Ubíqua e Pervasiva e IoT - Unidade 2 | ⬜ |  |  |
 | 27/04 - 03/05 | Desenvolvimento de Aplicações Móveis - Unidade 1 | ⬜ |  |  |
