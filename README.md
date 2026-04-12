@@ -1,4 +1,4 @@
-# TÍTULO DO PROJETO
+# E-Commerce Escalável
 
 `CURSO: Sistemas de Informação`
 
@@ -6,20 +6,23 @@
 
 `SEMESTRE: 6º`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O presente projeto consiste no desenvolvimento de uma plataforma de e-commerce robusta e escalável, projetada para operar em ambientes distribuídos com interfaces específicas para web e dispositivos móveis. O objetivo central é implementar um sistema capaz de gerenciar volumes elevados de transações e controle de estoque de forma descentralizada, distribuindo a carga de processamento e o armazenamento de dados entre múltiplos servidores para assegurar a alta disponibilidade e a tolerância a falhas.
+
+A arquitetura será fundamentada em princípios de sistemas distribuídos, utilizando APIs e serviços modulares para integrar as funcionalidades de front-end e back-end. Focando na escalabilidade horizontal, a solução busca otimizar o tempo de resposta e garantir a integridade das informações de pedidos em tempo real, proporcionando uma experiência de usuário fluida e segura, independentemente da oscilação na demanda de acessos ou da complexidade das operações logísticas envolvidas.
 
 ## Integrantes
 
-* [Nome completo do aluno 1](docs/atas/aluno1.md)
-* [Nome completo do aluno 2](docs/atas/aluno2.md)
-* [Nome completo do aluno 3](docs/atas/aluno3.md)
-* [Nome completo do aluno 4](docs/atas/aluno4.md)
-* [Nome completo do aluno 5](docs/atas/aluno5.md)
-* [Nome completo do aluno 6](docs/atas/aluno6.md)
+* [Hugo Freitas da Cruz](docs/atas/aluno1.md)
+* [Carlos Alberto Morais Junior](docs/atas/aluno2.md)
+* [Gabriel Freitas Cambraia](docs/atas/aluno3.md)
+* [João Gabriel Perez Monteiro](docs/atas/aluno4.md)
+* [Marcos Vinício Araújo Almeida](docs/atas/aluno5.md)
+* [Nicolas Pontes Borges](docs/atas/aluno6.md)
+* [Vitor Gabriel Linas](docs/atas/aluno7.md)
 
 ## Orientador
 
-* Nome completo do professor 1
+* Kleber Jacques Ferreira de Souza
 
 ## 📊 Relatório de Contribuições
 
